@@ -1,0 +1,10 @@
+sku,location,inventoried_quantity,inventoryHistoryUrl,processed_at,status,error
+"KT872BI","VR-UNISHOW","","https://vaporider.myshopify.com/admin/products/inventory/52504628560175/inventory_history","2025-09-25T01:35:20.532Z","error","No ""Odoo shopify connector"" row found"
+"KT872BRI","VR-UNISHOW","","https://vaporider.myshopify.com/admin/products/inventory/52504671682863/inventory_history","2025-09-25T01:35:25.937Z","error","No ""Odoo shopify connector"" row found"
+"KT872BC","VR-UNISHOW","","https://vaporider.myshopify.com/admin/products/inventory/52504673583407/inventory_history","2025-09-25T01:35:31.520Z","error","No ""Odoo shopify connector"" row found"
+"KT872CL","VR-UNISHOW","99","https://vaporider.myshopify.com/admin/products/inventory/52504673616175/inventory_history","2025-09-25T01:35:36.982Z","success",""
+"KT872DPK","VR-UNISHOW","81","https://vaporider.myshopify.com/admin/products/inventory/52504673648943/inventory_history","2025-09-25T01:35:42.361Z","success",""
+"KT872MM","VR-UNISHOW","55","https://vaporider.myshopify.com/admin/products/inventory/52504673681711/inventory_history","2025-09-25T01:35:47.825Z","success",""
+"KT872SAI","VR-UNISHOW","113","https://vaporider.myshopify.com/admin/products/inventory/52504673714479/inventory_history","2025-09-25T01:35:53.320Z","success",""
+"KT872SFF","VR-UNISHOW","","https://vaporider.myshopify.com/admin/products/inventory/52504673747247/inventory_history","2025-09-25T01:35:58.833Z","error","No ""Odoo shopify connector"" row found"
+"KT872SMP","VR-UNISHOW","74","https://vaporider.myshopify.com/admin/products/inventory/52504673780015/inventory_history","2025-09-25T01:36:04.306Z","success",""
